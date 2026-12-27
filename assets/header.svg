@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">REZZ / RLN — Build. Experiment. Refine.</title><desc id="desc">Dark graphite banner with teal wireframe and developer identity.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D141B"/><stop offset="1" stop-color="#070B10"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#24CDB1" stop-opacity=".24"/><stop offset="1" stop-color="#24CDB1" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#C3F8F0" stroke-opacity=".065"/></pattern>
+  <linearGradient id="line"><stop stop-color="#58E6C9"/><stop offset="1" stop-color="#277C83"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="1199" height="319" rx="22" fill="url(#bg)" stroke="#294039"/>
+<rect x="16" y="16" width="1168" height="288" rx="13" fill="url(#grid)"/>
+<ellipse cx="963" cy="150" rx="242" ry="185" fill="url(#glow)"/>
+<path d="M34 79V34H79M1121 34H1166V79M34 241V286H79M1121 286H1166V241" stroke="#5AE7CE" stroke-width="2" fill="none" opacity=".7"/>
+<g fill="none" stroke="#5AE7CE" stroke-width="1.4" opacity=".75">
+  <path d="M935 45 1094 113 1062 238 904 282 817 151Z"/>
+  <path d="M935 45 963 147 1062 238M817 151 963 147 1094 113M904 282 963 147"/>
+  <path d="M935 73 1064 124 1039 219 913 252 843 153Z" opacity=".6"/>
+  <path d="M935 98 1033 134 1016 200 922 224 870 154Z" opacity=".4"/>
+  <circle cx="963" cy="147" r="105" stroke-dasharray="3 10" opacity=".5"/>
+  <circle cx="963" cy="147" r="148" stroke-dasharray="1 12" opacity=".3"/>
+  <path d="M800 147h328M963 28v249" stroke-dasharray="7 8" opacity=".35"/>
+</g>
+<g fill="#A2FFED"><circle cx="935" cy="45" r="4"/><circle cx="1094" cy="113" r="4"/><circle cx="1062" cy="238" r="4"/><circle cx="904" cy="282" r="4"/><circle cx="817" cy="151" r="4"/><circle cx="963" cy="147" r="5"/></g>
+<g font-family="monospace">
+  <circle cx="88" cy="63" r="4" fill="#58E6C9"/>
+  <text x="103" y="67" font-size="14" letter-spacing="2.5" fill="#9BBEB6">INDEPENDENT DEVELOPER / INDONESIA</text>
+  <text x="77" y="166" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" letter-spacing="-3" fill="#EDF4F3">REZZ<tspan fill="#58E6C9"> / </tspan>RLN</text>
+  <rect x="83" y="184" width="125" height="3" rx="1.5" fill="url(#line)"/>
+  <text x="83" y="220" fill="#D3DEDD" font-size="22" letter-spacing=".2">Build. Experiment. Refine.</text>
+  <text x="83" y="252" fill="#89A6A1" font-size="14" letter-spacing="1.1">@rezzrlnmyy</text>
+  <text x="1060" y="290" text-anchor="end" fill="#89A6A1" font-size="11" letter-spacing="2">REAL-TIME / DIGITAL</text>
+</g>
+</svg>
