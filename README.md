@@ -1,36 +1,25 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="REZZ / RLN — Build. Experiment. Refine." />
+<img src="./assets/header.svg" width="100%" alt="A quiet golden hour — original illustration" />
 
-<br />
+# Gracious
 
 **Game development · Creative coding · Real-time graphics**
 
-I explore the intersection of 3D, interactive experiences, and software.<br />
-Always experimenting, refining, and learning through building.
+*“Dig deeper into something in an unusual way.”*
 
-</div>
+<a href="https://me.darksecret.cloud">Website</a> &nbsp;·&nbsp; <a href="https://github.com/rezzrlnmyy">GitHub</a>
 
----
+<br />
 
-### `01` &nbsp; Focus
+<img src="./assets/toolkit.svg" width="94%" alt="Toolkit: Godot, Blender, Roblox Studio, Three.js, JavaScript, TypeScript, Python, Linux, Git and Vercel" />
 
-- Real-time worlds, lighting, animation, and gameplay.
-- Web experiences, Android development, and performance optimization.
-- AI-assisted workflows, automation, and creative tools.
+<br /><br />
 
-### `02` &nbsp; Toolkit
+<a href="https://github.com/rezzrlnmyy#contributions"><img src="./assets/activity.svg" width="94%" alt="Public GitHub activity snapshot — December 27, 2026" /></a>
 
-| Area | Tools |
-| :--- | :--- |
-| Game & 3D | Godot · Blender · Roblox Studio |
-| Interactive web | Three.js · JavaScript · TypeScript · HTML/CSS |
-| Workflow | Git · Linux · Python · Vercel |
+<br />
 
----
-
-<div align="center">
-
-<sub>STAY CURIOUS &nbsp; / &nbsp; KEEP BUILDING</sub>
+<sub>Keep learning. Keep creating. Stay curious. ✧</sub>
 
 </div>
